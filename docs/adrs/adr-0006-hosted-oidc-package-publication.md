@@ -1,5 +1,7 @@
 # ADR-0006: Hosted OIDC Package Publication
 
+> Historical registration policy: the stored-credential route is retired. Current releases follow the tokenless publication design and ADR 0014.
+
 - Status: Accepted
 - Date: 2026-08-11
 

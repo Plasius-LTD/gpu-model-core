@@ -394,9 +394,11 @@ pull request, exact-main CI must pass, and the immutable tarball is published
 through npm OIDC. Package-specific adaptations are limited to GitHub-hosted CI
 while the organisation runner is unavailable, current Node-24-compatible action
 majors with best-effort Codecov CLI upload, and a protected-merge retry when
-repository auto-merge is unavailable. Version `0.1.0` may use the explicit,
-time-limited `bootstrap_first_publish` production gate only while the package is absent;
-that credential is removed after the npm trusted publisher binding is active.
+repository auto-merge is unavailable. Every release now requires hosted OIDC;
+the former bootstrap input and credential path are permanently removed. The
+publisher uses distinct empty npm configs and rechecks main immediately before
+publishing. See the [tokenless publication design](docs/design/tokenless-npm-publication.md)
+and [ADR 0014](docs/adrs/adr-0014-tokenless-npm-publication.md).
 <!-- END PLASIUS RELEASE INTEGRITY -->
 
 ## Adapter contracts and canonical conversion
