@@ -9,6 +9,20 @@ The format is based on **[Keep a Changelog](https://keepachangelog.com/en/1.1.0/
 
 ## [Unreleased]
 
+- **Added**
+  - (placeholder)
+
+- **Changed**
+  - (placeholder)
+
+- **Fixed**
+  - (placeholder)
+
+- **Security**
+  - (placeholder)
+
+## [0.7.4] - 2026-12-01
+
 - Require tokenless GitHub OIDC publication, remove legacy bootstrap credentials and preserve the package-specific build and release checks.
 
 - **Added**
@@ -640,7 +654,7 @@ The format is based on **[Keep a Changelog](https://keepachangelog.com/en/1.1.0/
 
 ---
 
-[Unreleased]: https://github.com/Plasius-LTD/gpu-model-core/compare/v0.7.3...HEAD
+[Unreleased]: https://github.com/Plasius-LTD/gpu-model-core/compare/v0.7.4...HEAD
 [1.0.0]: https://github.com/Plasius-LTD/schema/releases/tag/v1.0.0
 [1.0.13]: https://github.com/Plasius-LTD/schema/releases/tag/v1.0.13
 [1.0.17]: https://github.com/Plasius-LTD/schema/releases/tag/v1.0.17
@@ -691,3 +705,4 @@ The format is based on **[Keep a Changelog](https://keepachangelog.com/en/1.1.0/
 [0.7.1]: https://github.com/Plasius-LTD/gpu-model-core/releases/tag/v0.7.1
 [0.7.2]: https://github.com/Plasius-LTD/gpu-model-core/releases/tag/v0.7.2
 [0.7.3]: https://github.com/Plasius-LTD/gpu-model-core/releases/tag/v0.7.3
+[0.7.4]: https://github.com/Plasius-LTD/gpu-model-core/releases/tag/v0.7.4
