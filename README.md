@@ -548,3 +548,14 @@ The IO examples are covered by `tests/adapter-registry.test.ts`; all TypeScript
 blocks in this section are additionally compiled against the built public
 package during release verification. See [ADR-0010](docs/adrs/adr-0010-canonical-adapter-registry.md)
 for compatibility with the initial site design and package ownership boundaries.
+
+### Opaque breakable-voxel appearance
+
+The opt-in `createVoxelRenderPalette` validates authored opaque, linear-colour
+surfaces. A stable content-authored material ID resolves at every LOD. Pass
+canonical rest/current face occupancy to `classifyVoxelFace`: hidden faces return
+`null`, newly exposed formerly hidden faces use the optional authored interior, and
+already-visible surfaces use the exterior. A missing interior reuses the exterior.
+The palette does not change PVOX bytes, accept inferred IDs, choose physical
+coefficients, or advance the collision/fracture solver. A renderer chooses which
+profile details it supports; none of the profile names guarantee a shader.
