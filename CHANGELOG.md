@@ -10,6 +10,20 @@ The format is based on **[Keep a Changelog](https://keepachangelog.com/en/1.1.0/
 ## [Unreleased]
 
 - **Added**
+  - (placeholder)
+
+- **Changed**
+  - (placeholder)
+
+- **Fixed**
+  - (placeholder)
+
+- **Security**
+  - (placeholder)
+
+## [0.8.0] - 2026-12-30
+
+- **Added**
   - Add an opt-in visual voxel material palette with stable IDs and authored fracture interiors.
 
 - **Changed**
@@ -686,7 +700,7 @@ The format is based on **[Keep a Changelog](https://keepachangelog.com/en/1.1.0/
 
 ---
 
-[Unreleased]: https://github.com/Plasius-LTD/gpu-model-core/compare/v0.7.6...HEAD
+[Unreleased]: https://github.com/Plasius-LTD/gpu-model-core/compare/v0.8.0...HEAD
 [1.0.0]: https://github.com/Plasius-LTD/schema/releases/tag/v1.0.0
 [1.0.13]: https://github.com/Plasius-LTD/schema/releases/tag/v1.0.13
 [1.0.17]: https://github.com/Plasius-LTD/schema/releases/tag/v1.0.17
@@ -740,3 +754,4 @@ The format is based on **[Keep a Changelog](https://keepachangelog.com/en/1.1.0/
 [0.7.4]: https://github.com/Plasius-LTD/gpu-model-core/releases/tag/v0.7.4
 [0.7.5]: https://github.com/Plasius-LTD/gpu-model-core/releases/tag/v0.7.5
 [0.7.6]: https://github.com/Plasius-LTD/gpu-model-core/releases/tag/v0.7.6
+[0.8.0]: https://github.com/Plasius-LTD/gpu-model-core/releases/tag/v0.8.0
