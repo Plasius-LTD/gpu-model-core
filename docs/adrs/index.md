@@ -15,3 +15,5 @@
 - [ADR-0013: Preserve authored empty animation clips](./adr-0013-empty-animation-clips.md)
 
 - [ADR 0014: Tokenless npm publication](adr-0014-tokenless-npm-publication.md)
+
+- [ADR-0015: Opaque voxel face appearance](./adr-0015-opaque-voxel-face-appearance.md)

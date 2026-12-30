@@ -10,7 +10,7 @@ The format is based on **[Keep a Changelog](https://keepachangelog.com/en/1.1.0/
 ## [Unreleased]
 
 - **Added**
-  - (placeholder)
+  - Add an opt-in visual voxel material palette with stable IDs and authored fracture interiors.
 
 - **Changed**
   - (placeholder)
